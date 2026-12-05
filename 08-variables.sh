@@ -2,4 +2,4 @@
 
 DATE=${date}
 
-echo $DATE 
+echo "Script executed at $DATE" 
