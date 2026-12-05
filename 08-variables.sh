@@ -1,5 +1,5 @@
 #!/bin/bash 
 
-DATE=${date}
+DATE=$(date)
 
 echo "Script executed at ${DATE}" 
