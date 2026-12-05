@@ -8,4 +8,5 @@ echo "who is running this: $USER"
 echo "Home Directory of user: $HOME" 
 echo "PID of the script: $$"
 sleep 50 & 
-echo "PID of the last command in background is $!" 
+echo "PID of the last command in background is: $!" 
+echo "PID of the last command is: $?"
