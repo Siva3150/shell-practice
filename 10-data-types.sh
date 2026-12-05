@@ -9,6 +9,7 @@ SUM=$(($NUMBER1+$NUMBER2+$NAME))
 
 echo "SUM is: ${SUM}"
 
+# Size = 4, Max index = 3
 PERSONS=("Ram" "Lakshman" "Seetha" "Hanuman")
 
 echo "All Persons: ${PERSONS[@]}"
