@@ -14,3 +14,4 @@ PERSONS=("Ram" "Lakshman" "Seetha" "Hanuman")
 echo "All Persons: ${PERSONS[@]}"
 echo "FIRST PERSON: ${PERSONS[0]}"
 echo "LAST PERSON: ${PERSONS[3]}"
+echo "LAST PERSON: ${PERSONS[10]}"
