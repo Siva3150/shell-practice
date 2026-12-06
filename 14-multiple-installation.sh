@@ -28,7 +28,7 @@ fi
 dnf install python3 -y 
  
 if [ $? -ne 0 ]; then 
- echo "ERROR: Installing python is failure 
+ echo "ERROR: Installing python is failure"
  exit 1 
 else 
  echo " Installing mysql is success" 
