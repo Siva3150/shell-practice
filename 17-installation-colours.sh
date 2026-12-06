@@ -42,10 +42,10 @@ dnf list installed nginx
    echo -e "Nginx already installed $Y Skipping $N"
  fi 
 
-dnf list installed python-3
+dnf list installed python3
  if [ $? -ne 0 ]; then 
   dnf install python3 -y 
   VALIDATE $? "Python3"
  else 
-  echo -e "Python-3 already installed $Y skipping $N" 
+  echo -e "Python3 already installed $Y skipping $N" 
 fi 
