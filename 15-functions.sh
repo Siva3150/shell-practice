@@ -20,13 +20,13 @@ fi
 
 dnf install mysql -y 
 
-VALIDATE() $? "MYSQL" 
+VALIDATE $? "MYSQL" 
 
 
 dnf install nginx -y 
 
-VALIDATE() $? "Nginx"
+VALIDATE $? "Nginx"
 
 dnf install python3 -y 
  
-VALIDATE() $? "Python3"
+VALIDATE $? "Python3"
