@@ -40,7 +40,7 @@ do
   # if exit status is o means package already installed, if not means package needs to install.
   if [ $? -ne 0 ]; then 
    dnf install $package -y &>>$LOG_FILE
-   VALIDATE $? "$PACKAGE" 
+   VALIDATE $? "$package" 
   else 
    echo -e "$package already installed ... $Y Skipping $N"
   fi 
