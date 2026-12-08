@@ -27,6 +27,8 @@ else
   echo -e "installing $2 is $G success $N" | tee -a $LOG_FILE
 fi 
 
+}
+
 #$@ -- all packages names
 
 for package in $@ 
